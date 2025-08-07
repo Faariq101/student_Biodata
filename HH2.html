@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        nav{
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            background-color: darkolivegreen;
+            padding: 10px;
+        }
+        div{
+            background-color: aqua;
+            padding: 20px;
+            border-radius: 15px;
+        }
+       
+    </style>
+</head>
+<body>
+    <nav class="nav_bar">
+        <div class="home" onclick="change_colour()">Home</div>
+        <div class="about">About</div>
+        <div class="project">Project</div>
+        <div class="login">Login</div>
+    </nav>
+
+    <script>
+        const home=document.querySelector(".home");
+
+       /* home.addEventListener("click", ()=>{
+           home.style.backgroundColor="purple"
+
+        }) */
+       
+        function change_colour(){
+           document.querySelector(".home").style.backgroundColor="purple"
+        }
+    </script>
+</body>
+</html>

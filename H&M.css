@@ -1,0 +1,15 @@
+nav{
+    background-color: aqua;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+}
+div{
+    background-color: blue;
+    padding: 20px 115px;
+    border-radius: 10px;
+    font-size: x-large;
+    f
+
+}

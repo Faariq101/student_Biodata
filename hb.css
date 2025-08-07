@@ -1,0 +1,26 @@
+nav{
+    background-color: blue;
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+div{
+    background-color: aqua;
+    border-radius: 5px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    font-size: x-large;
+    transition: 0.7s;
+}
+div:hover{
+    background-color: aliceblue;
+
+}
+a{
+    text-decoration: none;
+}
